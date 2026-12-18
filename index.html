@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carl "CJ" Johnson — Grove Street</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+    <img src="images/logo-gta.png" alt="GTA SA" onerror="imgFallback(this)">
+  </button>
+
+  <nav class="nav-menu" id="navMenu">
+    <div class="nav-menu-inner">
+      <div class="nav-logo">
+        <svg class="gta-logo" viewBox="0 0 420 250" role="img" aria-label="Grand Theft Auto: San Andreas">
+          <defs>
+            <path id="saArc" d="M 22,195 Q 210,170 398,195" fill="none" />
+          </defs>
+          <g class="gta-top" fill="#ffffff" stroke="#000000" stroke-width="6" paint-order="stroke fill" stroke-linejoin="round">
+            <text x="210" y="62" text-anchor="middle">grand</text>
+            <text x="210" y="112" text-anchor="middle">theft</text>
+            <text x="210" y="162" text-anchor="middle">auto</text>
+          </g>
+          <text class="gta-sa" fill="#ffffff" stroke="#000000" stroke-width="7" paint-order="stroke fill" stroke-linejoin="round" letter-spacing="2">
+            <textPath href="#saArc" startOffset="50%" text-anchor="middle">San Andreas</textPath>
+          </text>
+        </svg>
+      </div>
+      <ul>
+        <li><a href="#top">Биография</a></li>
+        <li><a href="#acts">Сюжет</a></li>
+        <li><a href="#gallery">Галерея</a></li>
+        <li><a href="#friend">Сайт друга</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page">
+
+    <!-- БЛОК 1: рамка вокруг всего про Си-Джея -->
+    <section class="block top-block framed" id="top">
+      <div class="portrait">
+        <img src="images/cj-portrait.jpg" alt="CJ" onerror="imgFallback(this)">
+      </div>
+
+      <div class="bio">
+        <p>Карл Джонсон — главный герой игры и один из лидеров уличной банды Grove Street Families. После гибели младшего брата в 1987 году он уехал из Лос-Сантоса в Либерти-Сити, где пять лет работал. В 1992 году Карл вернулся домой на похороны матери и сразу попал под шантаж продажного копа Фрэнка Тенпенни. Пройдя через предательство старых друзей и покорив криминальный мир всего штата, Си-Джей расправился с полицейскими, обзавёлся собственным бизнесом и вернул родной банде былую силу.</p>
+      </div>
+
+      <div class="vinewood.jpg" aria-hidden="true"></div>
+    </section>
+
+    <!-- БЛОК 2: тоже в рамке -->
+    <section class="block mid-block framed">
+      <div class="side-card">
+        <h3>Характеристики</h3>
+        <ul class="stats-list">
+          <li>Сила: 5/10</li>
+          <li>Ловкость: 5/10</li>
+          <li>Выносливость: 5/10</li>
+          <li>Интеллект: 5/10</li>
+          <li>Харизма: 5/10</li>
+          <li>Восприятие: 5/10</li>
+        </ul>
+        <p class="note">Меняются в зависимости от действий в игре</p>
+
+        <h4>Культовые фразы</h4>
+        <ul class="phrases">
+          <li>«Ah shit, here we go again» — «Чёрт, ну вот опять»</li>
+          <li>«Grove Street. Home. At least it was before I fucked everything up» — «Гроув-стрит. Дом. По крайней мере, был им, пока я всё не испортил»</li>
+          <li>«I know you're blind, man, but you gotta see this» — «Я знаю, что ты слепой, чувак, но ты должен это увидеть»</li>
+        </ul>
+      </div>
+
+      <div class="grove-text">
+        <p>Грув-стрит (Grove Street) — тупиковая улица в неблагополучном районе Гэнтон на востоке Лос-Сантоса и главная база уличной банды Grove Street Families, члены которой носят одежду зелёного цвета и принципиально выступают против тяжёлых наркотиков. На самой улице в одноэтажных домах живут ключевые фигуры группировки: в родном доме семьи Джонсонов обитает сам Си-Джей, по соседству живёт его старший брат и лидер банды Свит, а в домах напротив проживают их старые друзья детства и соратники по банде — Райдер и Оу-Джи Лок. Также в этом же тупике часто тусуются рядовые бойцы банды и живёт их знакомая Дениз Робинсон, а раньше здесь же обитал и Биг Смоук, пока не переехал в другой район города.</p>
+      </div>
+
+      <div class="city-photo">
+        <img src="images/city-ctreet.jpg" alt="Гроув-стрит">
+      </div>
+    </section>
+    <!-- БЛОК 3: акты -->
+    <section class="block acts-block" id="acts">
+      <article class="act">
+        <p><strong>Акт 1. Лос-Сантос.</strong> Си-Джей возвращается домой на похороны матери, попадает под шантаж продажных копов и помогает брату Свиту возродить родную банду. Всё рушится из-за предательства друзей Биг Смоука и Райдера, после чего Свита сажают в тюрьму, а Карла вывозят в глушь.</p>
+      </article>
+      <article class="act">
+        <p><strong>Акт 2. Сельская местность.</strong> Оставшись без денег, Си-Джей грабит местные заведения с Каталиной, участвует в нелегальных гонках и знакомится со старым хиппи Правдой. Выиграв заброшенный гаражи, герои отправляются дальше на север.</p>
+      </article>
+      <article class="act">
+        <p><strong>Акт 3. Сан-Фиерро.</strong> Карл налаживает в новом городе автобизнес, заводит дружбу с лидером местных Триад By Зи Му и уничтожает лагерь тарговцев, в котором состоял предатель Райдер.</p>
+      </article>
+
+      <div class="act-img"><img src="images/act1.png" alt="Акт 1" onerror="imgFallback(this)"></div>
+      <div class="act-img"><img src="images/act2.jpg" alt="Акт 2" onerror="imgFallback(this)"></div>
+      <div class="act-img"><img src="images/act3.jpg" alt="Акт 3" onerror="imgFallback(this)"></div>
+
+      <article class="act">
+        <p><strong>Акт 4. Пустыня.</strong> Таинственный правительственный агент Майк Торено заставляет Карла выполнять опасные спецоперации и учиться летать, обещая за это свободу Свита. Параллельно Си-Джей крадёт джетпак с секретной военной базы по просьбе Правды.</p>
+      </article>
+      <article class="act">
+        <p><strong>Акт 5. Лас-Вентурас.</strong> Си-Джей становится совладельцем казино Триад, организует дерзкое ограбление конкурирующего казино мафии, спасает рэпера Мадд Догга и расправляется с продажным копом Пуласки.</p>
+      </article>
+      <article class="act">
+        <p><strong>Акт 6. Возвращение в Лос-Сантос.</strong> Добившись освобождения брата, Карл вместе со Свитом возвращает контроль над районами. В разгар городских беспорядков Си-Джей убивает Биг Смоука и ставит точку в противостоянии с главным антагонистом — офицером Тенпенни.</p>
+      </article>
+    </section>
+<!-- БЛОК 4: галерея (все .png как в папке) -->
+<section class="block gallery-block" id="gallery">
+  <img src="images/gallery1.png" alt="Кадр 1" class="gallery-img">
+  <img src="images/gallery2.png" alt="Кадр 2" class="gallery-img">
+  <img src="images/gallery3.png" alt="Кадр 3" class="gallery-img">
+  <img src="images/gallery4.png" alt="Кадр 4" class="gallery-img">
+  <img src="images/gallery5.png" alt="Кадр 5" class="gallery-img">
+  <img src="images/gallery6.png" alt="Кадр 6" class="gallery-img">
+</section>
+    <!-- БЛОК 5: друг -->
+    <section class="block friend-block" id="friend">
+      <div class="friend-card">
+        <h2>Дружественный проект</h2>
+        <p>Мелвин «Биг Смоук» Харрис — лучший друг Си-Джея и один из лидеров Grove Street Families.</p>
+        <a href="https://example.com/big-smoke" target="_blank" rel="noopener noreferrer" class="btn">Перейти на сайт о Биг Смоуке</a>
+      </div>
+    </section>
+    <footer class="footer">
+      <p>© 2026 Алексеев С.Н., ГБПОУ НСО «НЭМК». Учебный проект.</p>
+      <p>Права на персонажа и вселенную GTA принадлежат Rockstar Games.</p>
+    </footer>
+  </main>
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox-close" id="lightboxClose">&times;</span>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Предыдущее изображение">&#10094;</button>
+    <img src="" alt="" id="lightboxImg">
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Следующее изображение">&#10095;</button>
+    <div class="lightbox-counter" id="lightboxCounter"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
