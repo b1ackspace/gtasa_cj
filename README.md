@@ -16,7 +16,6 @@
 - **JavaScript (ES6+)** — меню, лайтбокс, свайпы, отправка формы
 - **Git / GitHub / GitHub Pages** — хостинг
 - **Web3Forms** — приём сообщений формы на почту
-- **Google Fonts** — шрифт Russo One
 - **Кастомные шрифты** — Chalet, Diploma, Pricedown
 - **Figma** — макеты и референсы
 
