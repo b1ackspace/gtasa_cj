@@ -1,6 +1,6 @@
 ## Cайт-визитка для Карла Джонсона(CJ) из GTA:SA
 
-## Скриншоты
+## Скриншоты из сайта
 
 <img width="407" height="814" alt="image" src="https://github.com/user-attachments/assets/0cfe2255-4881-4d61-9d97-95f188385c50" />
 <img width="773" height="750" alt="image" src="https://github.com/user-attachments/assets/7c6f2971-46c6-469e-b42c-1f6ef643bef3" />
@@ -20,7 +20,7 @@
 - **Кастомные шрифты** — Chalet, Diploma, Pricedown
 - **Figma** — макеты и референсы
 
-## Функциональность
+## Функционал на сайте
 
 - Полноэкранное навигационное меню с плавным открытием
 - Кастомный SVG-логотип GTA: San Andreas
@@ -33,13 +33,14 @@
 - Форма обратной связи с валидацией и отправкой через Web3Forms
 - Плавные анимации и hover-эффекты
 
-## Установка и запуск
+## Запуск сайта на локалке
 
 1. Скачать весь код моего сайта по ссылке https://github.com/b1ackspace/gtasa_cj/
 2. После загрузки открыть VSCodium
 3. Нажием Open Folder
 4. Выбираем нашу папку main заранее достав ее с zip архива
 5. Нажимаем на index.html и откроется сайт в локальном режиме
+   
 ### 1. Клонировать репозиторий
 
 git clone https://github.com/b1ackspace/gtasa_cj.git
@@ -52,7 +53,7 @@ git clone https://github.com/b1ackspace/gtasa_cj.git
 5.Папка images отвечает за все фотографии в сайте визитке
 
 ### Ссылки
-- ТЗ - https://github.com/b1ackspace/gtasa_cj файл ТЗ_Сиджей
+- ТЗ сайта- https://github.com/b1ackspace/gtasa_cj файл ТЗ_Сиджей.docx
 
 - Фигма макет - https://www.figma.com/design/YWMCblf1AxFOyXYJ7CX6ct/Untitled?node-id=1-7&t=tuI0S6txp8aUZBLg-0
 
