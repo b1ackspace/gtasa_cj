@@ -53,4 +53,4 @@ git clone https://github.com/b1ackspace/gtasa_cj.git
 
 ### Ссылки
 ТЗ - https://github.com/b1ackspace/gtasa_cj файл ТЗ_Сиджей
-Фигма -
+Фигма макет - https://www.figma.com/design/YWMCblf1AxFOyXYJ7CX6ct/Untitled?node-id=1-7&t=tuI0S6txp8aUZBLg-0
