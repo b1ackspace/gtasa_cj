@@ -5,7 +5,6 @@ window.imgFallback = function(img) {
 
   const base = img.src.replace(/\.(jpg|jpeg|png|webp|gif|svg)$/i, '');
   const exts = ['.png', '.jpeg', '.webp', '.gif', '.svg'];
-
   let i = 0;
   function tryNext() {
     if (i >= exts.length) {
@@ -41,8 +40,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightboxImg');
   const lightboxClose = document.getElementById('lightboxClose');
-
-  // Новые элементы управления
   const prevBtn = document.getElementById('lightboxPrev');
   const nextBtn = document.getElementById('lightboxNext');
   const counter = document.getElementById('lightboxCounter');
@@ -58,7 +55,7 @@ document.addEventListener('DOMContentLoaded', () => {
     link.addEventListener('click', () => navMenu.classList.remove('open'));
   });
 
-  // Открытие лайтбокса по клику на галерею
+  // Открытие лайтбокса
   galleryImgs.forEach((img, index) => {
     img.addEventListener('click', () => {
       if (img.classList.contains('img-fallback')) return;
@@ -97,7 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.body.style.overflow = '';
   }
 
-  // Кнопки-стрелки
+  // Кнопки
   if (prevBtn) prevBtn.addEventListener('click', (e) => { e.stopPropagation(); showPrev(); });
   if (nextBtn) nextBtn.addEventListener('click', (e) => { e.stopPropagation(); showNext(); });
 
@@ -117,7 +114,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e.key === 'ArrowRight') showNext();
   });
 
-  // Свайпы на мобильных
+  // Свайпы
   let touchStartX = 0;
   let touchEndX = 0;
 
@@ -133,4 +130,38 @@ document.addEventListener('DOMContentLoaded', () => {
       else showPrev();
     }
   }, { passive: true });
+// форма обратной связи
+  const contactForm = document.getElementById('contactForm');
+  const formStatus = document.getElementById('formStatus');
+
+  if (contactForm) {
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      formStatus.classList.remove('error');
+      formStatus.textContent = 'Отправка...';
+
+      const formData = new FormData(contactForm);
+
+      try {
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: formData,
+          headers: { 'Accept': 'application/json' }
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+          formStatus.textContent = 'Спасибо! Сообщение отправлено.';
+          contactForm.reset();
+        } else {
+          formStatus.classList.add('error');
+          formStatus.textContent = 'Ошибка: ' + (result.message || 'попробуйте позже');
+        }
+      } catch {
+        formStatus.classList.add('error');
+        formStatus.textContent = 'Ошибка сети. Проверьте подключение.';
+      }
+    });
+  }
 });
